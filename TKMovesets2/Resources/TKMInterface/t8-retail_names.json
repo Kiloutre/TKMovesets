@@ -8,7 +8,7 @@
     },
     {
       "file": "ALL_movenames_retail.csv",
-      "sha256": "c251e26bd89a27d42d7dfda9372c33925a5390f1400f8407629fb1789ad6d4df"
+      "sha256": "92b327586e438c6dbae064aa0d30eeb0a572266b9bd4a44f74b084eec13923ca"
     },
     {
       "file": "extra_names.json",
@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 1167,
-    "name_hashes": 47221
+    "unnamed_move_rows": 1166,
+    "name_hashes": 47222
   },
   "characters": [
     {
@@ -107,7 +107,7 @@
       "evidence": "movelist text; T7 t7_LIDIA (89, next 6)",
       "note": "",
       "move_count": 2442,
-      "named_move_count": 2397,
+      "named_move_count": 2398,
       "runtime_id": 34
     },
     {
@@ -5647,6 +5647,7 @@
     "0x1AB8B088": "Bcmn_at_tslk00",
     "0x1AC064F7": "Kg_fs_midkick3",
     "0x1AC22830": "Jn_mc02d_R_AD",
+    "0x1AC23755": "sDm_toht32_Y7B1R3",
     "0x1AC588DC": "Qt_syark00",
     "0x1AC69D37": "Igrf_at_kwlprk",
     "0x1ACBBC39": "Yrat_at_rigoh",
