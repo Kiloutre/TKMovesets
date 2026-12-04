@@ -8,7 +8,7 @@
     },
     {
       "file": "ALL_movenames_retail.csv",
-      "sha256": "6cfc18f25fe10ac283539f1ce1ad971b28210621ac24d4ff40a5cd088c36bf00"
+      "sha256": "3012546bae64c5f73007b84921e4a1c196c8189aadd61719091af8fad154a347"
     },
     {
       "file": "extra_names.json",
@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 1408,
-    "name_hashes": 47210
+    "unnamed_move_rows": 1405,
+    "name_hashes": 47213
   },
   "characters": [
     {
@@ -599,7 +599,7 @@
       "evidence": "T7 t7_KAZUYA (180, next 7)",
       "note": "variant (body GRL = Kazuya; moves Kz_)",
       "move_count": 2571,
-      "named_move_count": 2524
+      "named_move_count": 2527
     },
     {
       "code": "xxc",
@@ -11215,6 +11215,7 @@
     "0x39119B2F": "SPQtA_09",
     "0x39132A03": "Re_noGlk01",
     "0x3915FFBF": "chtna_at_moos",
+    "0x39169D98": "Xxb_DevilAttackWarp",
     "0x391899BE": "Nj_4rprk",
     "0x391A43B0": "snkna_at_non2hw_f",
     "0x391D2CA5": "lzdna_at_syrp",
@@ -19892,6 +19893,7 @@
     "0x67C37AF2": "Un_Story_Std_4LP",
     "0x67C9399A": "Ym_9RP_cancel",
     "0x67C9FD73": "mk_wns_sp82_2",
+    "0x67CD0337": "Xxb_DevilAttackWarp_end",
     "0x67CD2050": "wkzyt_at_lklp",
     "0x67CDC220": "Aa_strpTstep_7CS",
     "0x67D04047": "Km_lrp",
@@ -28404,6 +28406,7 @@
     "0x9639AE5F": "ccn_ac09_b01_s00",
     "0x9639E59B": "An_syalk00",
     "0x963B0A3F": "Dc_t_srk00",
+    "0x963B2E0A": "Xxb_DevilAttackWarp_long",
     "0x963E6310": "tiger_un2_y",
     "0x963F7F8C": "An_koplp00",
     "0x963F8722": "story_2LP",
