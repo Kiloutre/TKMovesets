@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 1055,
-    "name_hashes": 47233
+    "unnamed_move_rows": 942,
+    "name_hashes": 47246
   },
   "characters": [
     {
@@ -32,7 +32,7 @@
       "evidence": "movelist text; CNT characters.md",
       "note": "",
       "move_count": 2326,
-      "named_move_count": 2308,
+      "named_move_count": 2310,
       "runtime_id": 27
     },
     {
@@ -45,7 +45,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JIN (222, next 5)",
       "note": "",
       "move_count": 2742,
-      "named_move_count": 2718
+      "named_move_count": 2720
     },
     {
       "code": "bbn",
@@ -57,7 +57,7 @@
       "evidence": "movelist text; T7 t7_FRV (292, next 4)",
       "note": "",
       "move_count": 2351,
-      "named_move_count": 2333,
+      "named_move_count": 2335,
       "runtime_id": 31
     },
     {
@@ -70,7 +70,7 @@
       "evidence": "movelist text; T7 t7_HEIHACHI (130, next 9)",
       "note": "",
       "move_count": 2521,
-      "named_move_count": 2499,
+      "named_move_count": 2501,
       "runtime_id": 35
     },
     {
@@ -83,7 +83,7 @@
       "evidence": "movelist text; T7 t7_STEVE_FOX (467, next 10)",
       "note": "",
       "move_count": 2436,
-      "named_move_count": 2418
+      "named_move_count": 2420
     },
     {
       "code": "cat",
@@ -95,7 +95,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2258,
-      "named_move_count": 2240
+      "named_move_count": 2242
     },
     {
       "code": "cbr",
@@ -107,7 +107,7 @@
       "evidence": "movelist text; T7 t7_LIDIA (89, next 6)",
       "note": "",
       "move_count": 2442,
-      "named_move_count": 2400,
+      "named_move_count": 2407,
       "runtime_id": 34
     },
     {
@@ -120,7 +120,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JACK (164, next 141)",
       "note": "",
       "move_count": 2350,
-      "named_move_count": 2332
+      "named_move_count": 2334
     },
     {
       "code": "cht",
@@ -132,7 +132,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_BRYAN (274, next 5)",
       "note": "",
       "move_count": 2312,
-      "named_move_count": 2294
+      "named_move_count": 2296
     },
     {
       "code": "cml",
@@ -144,7 +144,7 @@
       "evidence": "movelist text; T7 t7_YOSHIMITSU (254, next 46)",
       "note": "",
       "move_count": 2609,
-      "named_move_count": 2589
+      "named_move_count": 2591
     },
     {
       "code": "crw",
@@ -156,7 +156,7 @@
       "evidence": "movelist text; T7 t7_ZAFINA (308, next 7)",
       "note": "",
       "move_count": 2325,
-      "named_move_count": 2301,
+      "named_move_count": 2303,
       "runtime_id": 25
     },
     {
@@ -169,7 +169,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_CLAUDIO (180, next 13)",
       "note": "",
       "move_count": 2132,
-      "named_move_count": 2114
+      "named_move_count": 2116
     },
     {
       "code": "der",
@@ -181,7 +181,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_ASUKA (270, next 52)",
       "note": "",
       "move_count": 2340,
-      "named_move_count": 2315
+      "named_move_count": 2317
     },
     {
       "code": "dog",
@@ -193,7 +193,7 @@
       "evidence": "movelist text; T7 t7_EDDY (108, next 3)",
       "note": "",
       "move_count": 2249,
-      "named_move_count": 2226,
+      "named_move_count": 2228,
       "runtime_id": 33
     },
     {
@@ -206,7 +206,7 @@
       "evidence": "movelist text; T7 t7_ELEONOR (271, next 5)",
       "note": "",
       "move_count": 2298,
-      "named_move_count": 2280
+      "named_move_count": 2282
     },
     {
       "code": "got",
@@ -218,7 +218,7 @@
       "evidence": "",
       "note": "non-playable chr_0037 (moves G_; not in movelists)",
       "move_count": 1805,
-      "named_move_count": 1803
+      "named_move_count": 1805
     },
     {
       "code": "grf",
@@ -230,7 +230,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_PAUL (222, next 10)",
       "note": "",
       "move_count": 2344,
-      "named_move_count": 2326
+      "named_move_count": 2328
     },
     {
       "code": "grl",
@@ -242,7 +242,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_KAZUYA (193, next 7)",
       "note": "",
       "move_count": 2471,
-      "named_move_count": 2442
+      "named_move_count": 2444
     },
     {
       "code": "hms",
@@ -254,7 +254,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_EMILIE (245, next 2)",
       "note": "",
       "move_count": 2311,
-      "named_move_count": 2293
+      "named_move_count": 2295
     },
     {
       "code": "hrs",
@@ -266,7 +266,7 @@
       "evidence": "movelist text; T7 t7_SHAHEEN (142, next 8)",
       "note": "",
       "move_count": 2103,
-      "named_move_count": 2085
+      "named_move_count": 2087
     },
     {
       "code": "inu",
@@ -278,7 +278,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2342,
-      "named_move_count": 2324,
+      "named_move_count": 2326,
       "runtime_id": 43
     },
     {
@@ -303,7 +303,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_NSB (294, next 6)",
       "note": "",
       "move_count": 2318,
-      "named_move_count": 2300,
+      "named_move_count": 2302,
       "runtime_id": 26
     },
     {
@@ -316,7 +316,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_NINA (371, next 29)",
       "note": "",
       "move_count": 2527,
-      "named_move_count": 2504
+      "named_move_count": 2511
     },
     {
       "code": "ker",
@@ -328,7 +328,7 @@
       "evidence": "movelist text; T7 t7_KUNIMITSU (161, next 62)",
       "note": "",
       "move_count": 2326,
-      "named_move_count": 2307,
+      "named_move_count": 2309,
       "runtime_id": 41
     },
     {
@@ -341,7 +341,7 @@
       "evidence": "movelist text; T7 t7_ANNA (133, next 19)",
       "note": "",
       "move_count": 2319,
-      "named_move_count": 2295,
+      "named_move_count": 2297,
       "runtime_id": 37
     },
     {
@@ -354,7 +354,7 @@
       "evidence": "movelist text; T7 t7_FENG (257, next 3)",
       "note": "",
       "move_count": 2255,
-      "named_move_count": 2233
+      "named_move_count": 2235
     },
     {
       "code": "kmd",
@@ -366,7 +366,7 @@
       "evidence": "movelist text; T7 t7_DRAGUNOV (272, next 10)",
       "note": "",
       "move_count": 2314,
-      "named_move_count": 2295
+      "named_move_count": 2297
     },
     {
       "code": "knk",
@@ -378,7 +378,7 @@
       "evidence": "movelist text; T7 t7_ARMOR_KING (264, next 30)",
       "note": "",
       "move_count": 2538,
-      "named_move_count": 2514,
+      "named_move_count": 2516,
       "runtime_id": 39
     },
     {
@@ -391,7 +391,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2208,
-      "named_move_count": 2190
+      "named_move_count": 2192
     },
     {
       "code": "lzd",
@@ -403,7 +403,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LARS (221, next 2)",
       "note": "",
       "move_count": 2288,
-      "named_move_count": 2266
+      "named_move_count": 2268
     },
     {
       "code": "mnt",
@@ -415,7 +415,7 @@
       "evidence": "movelist text; T7 t7_ALISA (427, next 5)",
       "note": "",
       "move_count": 2522,
-      "named_move_count": 2499
+      "named_move_count": 2501
     },
     {
       "code": "okm",
@@ -427,7 +427,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2142,
-      "named_move_count": 2124,
+      "named_move_count": 2126,
       "runtime_id": 36
     },
     {
@@ -440,7 +440,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_KING (660, next 24)",
       "note": "",
       "move_count": 2815,
-      "named_move_count": 2796
+      "named_move_count": 2798
     },
     {
       "code": "pig",
@@ -452,7 +452,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LAW (312, next 25)",
       "note": "",
       "move_count": 2319,
-      "named_move_count": 2301
+      "named_move_count": 2303
     },
     {
       "code": "rat",
@@ -464,7 +464,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LIN_XIAOYU (467, next 15)",
       "note": "",
       "move_count": 2451,
-      "named_move_count": 2433
+      "named_move_count": 2435
     },
     {
       "code": "rbt",
@@ -476,7 +476,7 @@
       "evidence": "movelist text; T7 t7_KUMA (188, next 187)",
       "note": "",
       "move_count": 2280,
-      "named_move_count": 2260
+      "named_move_count": 2262
     },
     {
       "code": "snk",
@@ -488,7 +488,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_HWOARANG (236, next 6)",
       "note": "",
       "move_count": 2507,
-      "named_move_count": 2489
+      "named_move_count": 2491
     },
     {
       "code": "swl",
@@ -500,7 +500,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2292,
-      "named_move_count": 2272
+      "named_move_count": 2274
     },
     {
       "code": "test",
@@ -524,7 +524,7 @@
       "evidence": "movelist text; T7 t7_NSC (69, next 4)",
       "note": "",
       "move_count": 2128,
-      "named_move_count": 2109,
+      "named_move_count": 2112,
       "runtime_id": 38
     },
     {
@@ -537,7 +537,7 @@
       "evidence": "movelist text; T7 t7_PANDA (188, next 187)",
       "note": "",
       "move_count": 2291,
-      "named_move_count": 2271
+      "named_move_count": 2273
     },
     {
       "code": "usi",
@@ -549,7 +549,7 @@
       "evidence": "movelist text; T7 t7_BOB_SATSUMA (149, next 4)",
       "note": "",
       "move_count": 2366,
-      "named_move_count": 2343,
+      "named_move_count": 2345,
       "runtime_id": 42
     },
     {
@@ -562,7 +562,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2250,
-      "named_move_count": 2227,
+      "named_move_count": 2229,
       "runtime_id": 40
     },
     {
@@ -575,7 +575,7 @@
       "evidence": "movelist text; T7 t7_LEE (292, next 27)",
       "note": "",
       "move_count": 2341,
-      "named_move_count": 2323
+      "named_move_count": 2325
     },
     {
       "code": "xxa",
@@ -587,7 +587,7 @@
       "evidence": "",
       "note": "variant (body SWL = Devil Jin; moves Dj_)",
       "move_count": 2409,
-      "named_move_count": 2389
+      "named_move_count": 2391
     },
     {
       "code": "xxb",
@@ -599,7 +599,7 @@
       "evidence": "T7 t7_KAZUYA (180, next 7)",
       "note": "variant (body GRL = Kazuya; moves Kz_)",
       "move_count": 2571,
-      "named_move_count": 2537
+      "named_move_count": 2539
     },
     {
       "code": "xxc",
@@ -611,7 +611,7 @@
       "evidence": "T7 t7_JACK (167, next 144)",
       "note": "variant (body CCN = Jack-8; moves Jc_)",
       "move_count": 2487,
-      "named_move_count": 2462
+      "named_move_count": 2464
     },
     {
       "code": "xxd",
@@ -623,7 +623,7 @@
       "evidence": "",
       "note": "variant (body GRF = Paul; mixed Bx_/Zk_ moves)",
       "move_count": 1904,
-      "named_move_count": 1882
+      "named_move_count": 1884
     },
     {
       "code": "xxe",
@@ -635,7 +635,7 @@
       "evidence": "",
       "note": "variant of Devil Jin (movelist \"デビル仁\"; body SWL)",
       "move_count": 2385,
-      "named_move_count": 2365
+      "named_move_count": 2367
     },
     {
       "code": "xxf",
@@ -647,7 +647,7 @@
       "evidence": "",
       "note": "variant (moves He_ = Heihachi; not in character_list)",
       "move_count": 1959,
-      "named_move_count": 1939
+      "named_move_count": 1941
     },
     {
       "code": "xxg",
@@ -659,7 +659,7 @@
       "evidence": "",
       "note": "variant (moves He_ = Heihachi; not in character_list)",
       "move_count": 1952,
-      "named_move_count": 1934
+      "named_move_count": 1936
     },
     {
       "code": "zbr",
@@ -671,7 +671,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2385,
-      "named_move_count": 2362,
+      "named_move_count": 2364,
       "runtime_id": 28
     }
   ],
@@ -4162,6 +4162,7 @@
     "0x12B8F21B": "Cz_4rk",
     "0x12BA722A": "Esc_StSlpH_y",
     "0x12BD61AC": "sDm_KAOLee_ZDair",
+    "0x12BF4DE3": "sDm_zutukiR_low_effect",
     "0x12BFD704": "SPYmB_rplp",
     "0x12C41867": "okmyt_at_rk",
     "0x12C69648": "lzdss_co_3rp_6",
@@ -5297,6 +5298,7 @@
     "0x18A71EA6": "Pl_sdtetsu",
     "0x18A7EE13": "swloz_at_scr_f",
     "0x18A92A06": "Lw_SideLRP",
+    "0x18A9443C": "sGrd_02pu22G_EX_notcam",
     "0x18AB999F": "Mh_sFUN01_r",
     "0x18AC6AA6": "klwkj_at_hovuprp01_f",
     "0x18ADC94F": "Va_Ate_move_1",
@@ -10256,6 +10258,7 @@
     "0x34030525": "sBL_hL00",
     "0x34049F6F": "Jz_10comb3",
     "0x34058423": "Ym_crst_LPLPLPLP",
+    "0x3408D608": "aDw_newtmk01_air_FireKnife",
     "0x34091C17": "Ba_sWALKFMv",
     "0x340AAA40": "xxckb_co_rightwalk1",
     "0x340BAE9D": "crwha_at_press_on",
@@ -13299,6 +13302,7 @@
     "0x4461B1A6": "Zk_SUPER_7_52",
     "0x4462D643": "rbtkw_at_sylp",
     "0x44632870": "SPKgA_lulp",
+    "0x44639592": "Nd_cHizaStand_",
     "0x4465F1BC": "Nb_6wp_ex_grd03",
     "0x4467994D": "Ju_sabarp_y",
     "0x446CED0C": "Ym_jira_hit",
@@ -15180,6 +15184,7 @@
     "0x4E565074": "kari_n",
     "0x4E57D0D9": "pgnmo_un_V_utdrn_y",
     "0x4E58EA0C": "Hw_sp2stR1_",
+    "0x4E5B0BF1": "Ni_sepaktakraw",
     "0x4E5C1DF3": "Dj_Std_6LPRK_story",
     "0x4E622E27": "sDm_Lbody_B",
     "0x4E624CC7": "ctrss_un_yaguchi2release",
@@ -16928,6 +16933,7 @@
     "0x5787A2DA": "Va_Binlp01",
     "0x578A9A67": "ac10_b12_w00_n",
     "0x578B7FA4": "jly_ac05_b06_a03",
+    "0x578BF2E9": "aDw_newtmk00_air_ZD_KAL",
     "0x5793D71E": "Ju_t_slpF",
     "0x5793FF19": "My_EX_Reppuu",
     "0x5795F135": "sDm_KAOLeeL35",
@@ -21314,6 +21320,7 @@
     "0x6FBE1613": "Esc_Cp_Lnage_y",
     "0x6FBE1E26": "Ab_6wp_ex_tw",
     "0x6FBEB76B": "hrs_s02_vr00",
+    "0x6FBFB8FC": "Ni_sepaktakraw_Rstep",
     "0x6FBFCE8C": "aml_un_c30e",
     "0x6FC031D0": "La_SPdash_dlc_story",
     "0x6FC1935F": "bsnkz_at_flcklp02",
@@ -24869,6 +24876,7 @@
     "0x83276B4F": "He_lk00",
     "0x8327AA08": "sDm_KAK25Y24",
     "0x8328043E": "Na_Rsidenage_n_km",
+    "0x8329E702": "Ni_sepaktakraw_Lstep",
     "0x832A84D2": "Nd_66lrp",
     "0x832AC8AB": "cGrd_lR17",
     "0x832C2F0E": "rbtno_at_utzup",
@@ -27212,6 +27220,7 @@
     "0x8F98C7A5": "zbr_ac07_b01_s02",
     "0x8F9A2F3B": "Cp_SUPER_0",
     "0x8F9DF7A7": "La_Sewk2",
+    "0x8FA1AAC0": "aDw_newtmk00_air_FireKnife",
     "0x8FA1AAC7": "pighg_at_chargerk",
     "0x8FA43BDB": "Ak_sokubody_y",
     "0x8FA4BA8A": "Nd_66rphrp",
@@ -32760,6 +32769,7 @@
     "0xADFB4BD8": "sDm_KAO_32B",
     "0xADFF1AF9": "Rg_shoryu01",
     "0xADFF3CD1": "Aa_chain_kam",
+    "0xAE01E007": "sDm_2K3_By_low_effect",
     "0xAE0263F6": "Ft_LP2RK",
     "0xAE02D048": "sDm_harawaL35",
     "0xAE02DD60": "Zbr_kon_RKRP",
@@ -33126,7 +33136,7 @@
     "0xB0112E61": "He_ZoneD6_y",
     "0xB015223E": "Mt_RPK00H",
     "0xB01680C6": "Ak_PoiKick_n",
-    "0xB016DB48": "akB016DB48________",
+    "0xB016DB48": "comyt_gd_wallclash",
     "0xB01A61BD": "Vp_214ABEX",
     "0xB01B383F": "cmlmb_at_44lprkwp",
     "0xB01C6E7A": "Jc_pwp00E",
@@ -33464,6 +33474,7 @@
     "0xB1E535D1": "ccnmx_at_barrier_lp",
     "0xB1E5E646": "beekw_at_rai_lp",
     "0xB1E614D4": "fate_ccn_mntvsccn_20_vr00",
+    "0xB1E6B345": "Ni_sepaktakraw02",
     "0xB1E6C72E": "An_sjlk01F",
     "0xB1EB1FFC": "Jz_m_k_zan2",
     "0xB1EC360F": "Tcmn_dm_yl_kaoF",
@@ -45667,6 +45678,7 @@
     "0xF383A6B0": "Sm_rprk",
     "0xF383D88A": "Ym_tsuki",
     "0xF3842D91": "Mk_load_Kg",
+    "0xF387AB72": "sDm_zutukiF_low_effect",
     "0xF388B737": "Kg_66WP_EX_tw_y",
     "0xF3897DAD": "Jl_CREsc_y",
     "0xF389E5C1": "pigam_dm_9rp_y",
@@ -46965,6 +46977,7 @@
     "0xFAB85B6B": "Pl_6rplkarm",
     "0xFAB8E723": "My_s_trpHIT",
     "0xFAB9B699": "sDm_Rhd00_36G_NQ",
+    "0xFABBFBB0": "sDm_zutukiL_low_effect",
     "0xFAC172C4": "sDm_KAO_FR_30GY20",
     "0xFAC3F485": "ccnna_at_lp01",
     "0xFAC5C90C": "Okm_sJUMP_RPchak_Dalay2",

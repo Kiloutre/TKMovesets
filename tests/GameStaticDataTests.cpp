@@ -29,7 +29,7 @@ void RunGameStaticDataTests() {
         Check(missing.CharacterName(6) == "Character 6" && !missing.FindName(1), "Missing optional file did not fall back");
         auto data = Fixture(); Write(path, data.dump());
         auto loaded = GameStaticData::LoadOptional("t8-retail", path);
-        Check(loaded.Error().empty() && loaded.CharacterCount() == 2 && loaded.NameCount() == 47233, "Valid static data rejected");
+        Check(loaded.Error().empty() && loaded.CharacterCount() == 2 && loaded.NameCount() == 47246, "Valid static data rejected");
         Check(loaded.CharacterName(6) == "Jin Kazama" && loaded.CharacterName(999) == "Character 999", "Character label lookup failed");
         auto character = loaded.FindCharacter("ant");
         Check(character && character->id == 6 && character->japanese == "\xe4\xbb\x81" && character->playable == true, "Character identity or Unicode metadata lost");
@@ -39,7 +39,7 @@ void RunGameStaticDataTests() {
         Check(!GameStaticData::LoadOptional("t7", path).FindCharacter(6), "Retail names leaked into another game profile");
         auto reject = [&](Json corrupt) {
             Write(path, corrupt.dump()); auto result = GameStaticData::LoadOptional("t8-retail", path);
-            Check(!result.Error().empty() && result.CharacterCount() == 0 && result.NameCount() == 47233 && result.CharacterName(6) == "Character 6",
+            Check(!result.Error().empty() && result.CharacterCount() == 0 && result.NameCount() == 47246 && result.CharacterName(6) == "Character 6",
                 "Malformed static data partially published");
         };
         auto bad = data; bad["schema_version"] = 2; reject(bad);
@@ -64,7 +64,7 @@ void RunGameStaticDataTests() {
         Check(!GameStaticData::LoadOptional("t8-retail", path).Error().empty(), "Oversized optional file accepted");
         Check(loaded.CharacterName(6) == "Jin Kazama", "Loaded metadata borrowed mutable file storage");
         auto shipped = GameStaticData::LoadOptional("t8-retail");
-        Check(shipped.CharacterCount() == 53 && shipped.NameCount() == 47233 && shipped.CharacterName(6) == "Jin Kazama" &&
+        Check(shipped.CharacterCount() == 53 && shipped.NameCount() == 47246 && shipped.CharacterName(6) == "Jin Kazama" &&
             shipped.CharacterName(8) == "Kazuya Mishima" && shipped.CharacterName(15) == "Sergei Dragunov" &&
             shipped.FindCharacter("zbr") && shipped.FindCharacter("zbr")->name == "Reina", "Shipped retail data did not load beside executable");
         Check(shipped.FindName(0x0a27d720) && *shipped.FindName(0x0a27d720) == "Ycmn_dm_harai", "Shipped animation name hash failed");
@@ -75,7 +75,7 @@ void RunGameStaticDataTests() {
                 "Observed runtime character did not resolve to its moveset code");
         }
         Check(shipped.FindCharacter(38) == shipped.FindCharacter("dog"), "Runtime correction changed animation asset identity");
-        std::cout << "Static data tests passed: 53 fighters, 47233 names\n";
+        std::cout << "Static data tests passed: 53 fighters, 47246 names\n";
     } catch (...) { std::filesystem::remove_all(folder); throw; }
     std::filesystem::remove_all(folder);
 }
