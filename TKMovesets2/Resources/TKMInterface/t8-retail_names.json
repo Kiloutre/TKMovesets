@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 943,
-    "name_hashes": 47245
+    "unnamed_move_rows": 942,
+    "name_hashes": 47246
   },
   "characters": [
     {
@@ -524,7 +524,7 @@
       "evidence": "movelist text; T7 t7_NSC (69, next 4)",
       "note": "",
       "move_count": 2128,
-      "named_move_count": 2111,
+      "named_move_count": 2112,
       "runtime_id": 38
     },
     {
@@ -5298,6 +5298,7 @@
     "0x18A71EA6": "Pl_sdtetsu",
     "0x18A7EE13": "swloz_at_scr_f",
     "0x18A92A06": "Lw_SideLRP",
+    "0x18A9443C": "sGrd_02pu22G_EX_notcam",
     "0x18AB999F": "Mh_sFUN01_r",
     "0x18AC6AA6": "klwkj_at_hovuprp01_f",
     "0x18ADC94F": "Va_Ate_move_1",
