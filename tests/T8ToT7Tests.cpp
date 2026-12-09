@@ -86,6 +86,13 @@ void RunConversionRulesTests() {
     Check(rules.Map("t7_t8_alias_slot").Map(C::ToT8, 55) == 59u && !rules.Map("t7_t8_alias_slot").Map(C::ToT7, 31) &&
         rules.Map("t7_t8_alias_slot").Map(C::ToT7, 40) == 37u, "Alias slots");
     Check(rules.Map("t7_t8_character").Map(C::ToT8, 9) == 8u && rules.Map("t7_t8_character").Map(C::ToT7, 39) == 56u, "Characters");
+    // Camera zoom / orbit parameters: kept via map:t7_t8_prop (were dropped inside the old 0x8688..0x86B0 asset range).
+    const auto& props = rules.Map("t7_t8_prop");
+    Check(props.Map(C::ToT8, 0x8441) == 0x8694u && props.Map(C::ToT8, 0x8442) == 0x8695u && props.Map(C::ToT8, 0x8443) == 0x8696u &&
+        props.Map(C::ToT8, 0x8444) == 0x8697u && props.Map(C::ToT7, 0x8695) == 0x8442u && props.Map(C::ToT7, 0x8697) == 0x8444u &&
+        !rules.InList("t7_t8_drop_t8_props", 0x8694) && !rules.InList("t7_t8_drop_t8_props", 0x8697) &&
+        rules.InList("t7_t8_drop_t8_props", 0x8693) && rules.InList("t7_t8_drop_t8_props", 0x8698),
+        "Camera zoom property map stays out of the asset drop list");
     uint32_t id, v; std::array<uint32_t, 5> p{};
     Check(rules.ToT8(0x84C3, 0x07000123, id, p) == C::Rules::Applied::Mapped && id == 0x87EF && p[0] == 7 && p[1] == 0 && p[2] == 0x123,
         "Sound transform to T8");
