@@ -330,12 +330,11 @@ void RunT7ToRetailT8Tests() {
         const auto exportedCameras = R::Table(payload, 17);
         std::copy(exportedCameras.begin(), exportedCameras.end(), cameras.begin());
         const std::map<std::pair<uint32_t, uint32_t>, uint32_t> partial{{{4, 0x2001}, 0x2002}, {{1, 0x2000}, 0x2001}};
-        Check(RetailT8Import::ApplyThrowCameraIndices(cases, cameras, payload, &partial) == 2 &&
-            property(0).frame == ImportProfile::StrippedFrame && property(1).frame == ImportProfile::StrippedFrame &&
-            property(2).frame == 0x8004,
-            "An unpublished throw-camera variant did not silence both callers, or affected the direct camera");
+        Check(RetailT8Import::ApplyThrowCameraIndices(cases, cameras, payload, &partial) == 1 &&
+            property(0).frame == 0x8001 && property(1).frame == ImportProfile::StrippedFrame && property(2).frame == 0x8004,
+            "An unpublished throw-camera variant did not silence only the Rage Art camera call (the throw stays)");
         T7ToRetailT8::ConvertStandalone(header, blocks, t7, &report, false);
-        Check(report.throwsDropped == 3, "Throw calls with unavailable embedded cameras survived record-only conversion");
+        Check(report.throwsDropped == 2, "Record-only conversion: the throw must stay, Rage Art camera calls without their camera go");
     }
     const auto* strong = RetailT8::FindAlias(false,225);
     Check(strong && strong->target == 228,"Existing requirement alignment was lost");

@@ -428,9 +428,13 @@ struct Converter {
             // Projectile spawn: retail 0x827B takes the projectile row (table converted row for row below);
             // the spawn bone/offsets 33292..33295 map to 0x827C..0x827F through the catalog. Bone indices
             // are the same in both games (retail 0x14195B770: 0 Trans, 9 R_Hand, 13 L_Hand).
-            if (id == t7Throw || id == C::T7RageThrowProperty) {
+            // Throw: the value indexes the throw table, converted row for row. A throw is kept even when one of its
+            // animated camera variants did not convert (the variant keeps its T7 value): dropping it would remove the
+            // throw itself. The Rage Art throw camera only plays a camera, so it needs every variant converted.
+            if (id == t7Throw) { if (value < t7count[18]) mapped = t8Throw; else { ++rep->throwsDropped; return p; } }
+            else if (id == C::T7RageThrowProperty) {
                 if (value >= availableThrows.size() || !availableThrows[value]) { ++rep->throwsDropped; return p; }
-                mapped = id == t7Throw ? t8Throw : C::RetailRageThrowProperty;
+                mapped = C::RetailRageThrowProperty;
             }
             else if (id == t7Projectile) { if (value < t7count[3]) { mapped = t8Projectile; ++rep->projectileSpawns; } else ++rep->projectilesDropped; }
             std::optional<ConvertedProperty> converted;
@@ -1113,7 +1117,14 @@ std::optional<std::string> LiveConversion::UpdateRow(size_t table, uint64_t row,
             previous = next;
             return std::nullopt;
         }
-        if (table == 17) return "camera data changes can affect throw lists and embedded animations";
+        if (table == 17) {
+            // Presets keep their layout and are written as before; an animated variant or a moved list end changes
+            // which throws keep their camera and which animations are embedded.
+            const std::span<const Byte> current{m->Row(table, row), stride};
+            if (Get<uint16_t>(t7Row, 4) == C::AnimatedThrowCamera || Get<uint16_t>(current, 4) == C::AnimatedThrowCamera)
+                return "an animated throw camera changed";
+            if (!Get<uint32_t>(t7Row, 0) != !Get<uint32_t>(current, 0)) return "the end of a throw camera list moved";
+        }
         auto converted = c.Row(table, t7Row);
         if (table == 18 && Get<uint64_t>(converted, 8) != Get<uint64_t>({m->Row(table, row), stride}, 8))
             return "a throw changed its camera data list";

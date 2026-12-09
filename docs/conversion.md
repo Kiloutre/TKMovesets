@@ -164,8 +164,11 @@ Extra properties (table 9), for each T7 row until id 0:
   row (the table is converted row for row), else dropped.
 - Throw (T7 33852 -> retail `0x868F`, Rage Art 33853 -> `0x8690`): the value selects a table-18 row. Its table-17
   variants keep their weights, side and rotation. Presets (`0x16`) keep their shared IDs. Animated variants (`0x15`)
-  use the embedded category-4 clips from the T7 camera MOTAs. A missing variant drops the call during conversion, or
-  silences it at import if either custom camera could not be published. Import remaps the IDs of both sides after collisions.
+  use the embedded category-4 clips from the T7 camera MOTAs. Import remaps the IDs of both sides after collisions.
+  A variant whose clip did not convert keeps its T7 value. The throw (`0x868F`) is always kept, since dropping it
+  removes the throw itself (Jin, Emilie and Julia each have one throw with an unconvertible clip). The Rage Art camera
+  (`0x8690`) only plays a camera: it is dropped during conversion when a variant is missing, and silenced at import
+  when a converted clip could not be published.
 - Hand animation (T7 `0x842E` left / `0x842F` right -> retail `0x8610` / `0x8611`, `T7HandToRetailT8::HandProperties`):
   kept when its animation converted (see [Animations](#animations)), with the animation's retail hand index as value;
   else dropped, as before.
@@ -294,7 +297,8 @@ Dropped (conversion continues):
 - Property rows with no retail id, rows the import profile strips, rows a transform drops (`miss = drop`).
 - Hand, face, camera or wing animations whose animation did not convert, and the other asset properties of
   `list:t7_t8_drop_t8_props`.
-- Projectile spawns and throws whose row is out of range.
+- Projectile spawns and throws whose row is out of range, and Rage Art throw cameras (33853) with a variant whose clip
+  did not convert.
 - Property calls (`0x8000`+) inside requirement lists without a retail id.
 - MOTA archives themselves (only the animations properties play are converted), the training movelist and dialogues.
 - T7 projectile fields `0x7C`, `0x44`, `0x98`.

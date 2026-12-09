@@ -346,7 +346,7 @@ uint64_t ApplyThrowCameraIndices(std::span<Byte> extraProperties, std::span<Byte
         if (Read<uint16_t>(cameraData, at + 4) == C::AnimatedThrowCamera) {
             for (const auto offset : {at + 6, at + 8}) {
                 const auto value = Read<uint16_t>(cameraData, offset);
-                if (value < C::FirstRetailIndex) continue;
+                if (value < C::FirstRetailIndex || value > C::LastRetailIndex) continue; // preset or unconverted T7 value
                 if (indices) if (const auto found = indices->find({C::CameraCategory, value}); found != indices->end()) {
                     const auto published = static_cast<uint16_t>(found->second);
                     memcpy(cameraData.data() + offset, &published, sizeof(published));
@@ -363,7 +363,8 @@ uint64_t ApplyThrowCameraIndices(std::span<Byte> extraProperties, std::span<Byte
     uint64_t silenced = 0;
     for (size_t at = 0; at < extraProperties.size(); at += R::Tables[9].stride) {
         const auto id = Read<uint32_t>(extraProperties, at + 0x10);
-        if (id != C::RetailThrowProperty && id != C::RetailRageThrowProperty) continue;
+        // Only the Rage Art camera call is silenced: silencing 0x868F would remove the throw itself.
+        if (id != C::RetailRageThrowProperty) continue;
         const auto value = Read<uint32_t>(extraProperties, at + 0x14);
         if (value >= throws.size() / R::Tables[18].stride) continue;
         const auto camera = Read<uint64_t>(throws, value * R::Tables[18].stride + 8);
