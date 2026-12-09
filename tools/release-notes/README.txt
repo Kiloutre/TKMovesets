@@ -1,4 +1,4 @@
-TKMovesets2 1.3.1
+TKMovesets2 1.3.2
 =================
 
 Moveset export, import and editing tool for Tekken, now with retail Tekken 8
@@ -29,6 +29,17 @@ Read before use
   export or import. Players P1 and P2 are supported.
 - Keep backups of your files. Saves are atomic and the first overwrite keeps a
   backup of the original file, but this is still a modding tool.
+
+
+What's new in 1.3.2
+-------------------
+
+- Tekken 7 <-> Tekken 8: camera zoom properties (zoom focal point, zoom
+  effect, camera parameter, orbit) are converted instead of dropped.
+- Tekken 8 -> Tekken 7: the story flag check (777) follows the game: false
+  outside story mode. "Game decides" converts as versus; a story flag value
+  (0 to 4) bakes that chapter in.
+- Tekken 8 move names: 47,285 names (was 47,277).
 
 
 What's new in 1.3.1
