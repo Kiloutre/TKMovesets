@@ -92,7 +92,7 @@ Other users of the rules besides the converters: `RetailT8Import::ApplyProfileCo
   dropped with `miss = drop`; in a condition, the requirement is false; in a fix, the value is kept, or dropped with
   `miss = drop`; in a guard, no guard is added.
 - `setting(NAME)` reads the moveset's import profile (`ImportProfile::ConversionSettings`). Known names and defaults
-  (`ConversionRules::DefaultSettings`): `story_flag` 0, `in_heat` 0, `flags_clear` 1.
+  (`ConversionRules::DefaultSettings`): `story_mode` 0, `story_flag` 0, `in_heat` 0, `flags_clear` 1.
 - Nesting of parentheses/lookups is limited to 32, expression tree depth to 64.
 
 Inputs a rule may read:
@@ -114,7 +114,7 @@ newer build needs a new `t7_t8_rules_format`.
 
 | Key | Shipped | Used by |
 | --- | --- | --- |
-| `t7_t8_rules_version` | 6 | Version of the rule content; at least 1. Compared with the built-in version at load |
+| `t7_t8_rules_version` | 9 | Version of the rule content; at least 1. Compared with the built-in version at load |
 | `t7_t8_rules_format` | 1 | Syntax version; must equal `ConversionRules::SupportedFormat` (1) |
 | `t7_to_t8_req_highest_case` | 875 | T7 -> T8: unresolved T7 ids above it are never-true |
 | `t7_to_t8_req_never_true` | 220 | T7 -> T8 never-true row id (not 0) |
@@ -150,7 +150,7 @@ Within one map, two lines may not give one source value a target in the same dir
 | --- | --- | --- |
 | `t7_to_t8_req_known_false` | `418, 739` | T7 -> T8: unresolved ids with no T7 evaluator case below the highest case: never-true |
 | `t7_to_t8_req_default_false` | `560, 563, 636` | T7 -> T8: unknown flag checks not assumed true (customization, game mode, assist) |
-| `t7_t8_drop_t8_props` | `0x860F..0x8613, 0x8683..0x8685, 0x8780, 0x8688..0x86B0, 0x877A..0x877B` | Both directions: retail properties that play hand, face, wing or camera assets by id; dropped. Exception: T7 -> T8 hand, face, wing and camera animations that convert (`T7HandToRetailT8`, `T7FaceToRetailT8`, `T7WingToRetailT8`, `T7CameraToRetailT8`, see [conversion.md](conversion.md#animations)) |
+| `t7_t8_drop_t8_props` | `0x860F..0x8613, 0x8683..0x8685, 0x8780, 0x8688..0x8693, 0x8698..0x86B0, 0x877A..0x877B` | Both directions: retail properties that play hand, face, wing or camera assets by id; dropped. Exception: T7 -> T8 hand, face, wing and camera animations that convert (`T7HandToRetailT8`, `T7FaceToRetailT8`, `T7WingToRetailT8`, `T7CameraToRetailT8`, see [conversion.md](conversion.md#animations)). Parametric camera zoom/orbit `0x8694..0x8697` are kept via `map:t7_t8_prop` (`0x8441..0x8444`) |
 | `t8_to_t7_voice_drop` | `2` | T8 -> T7: voiceclip categories with no T7 value; dropped |
 
 ### Tables
@@ -182,8 +182,9 @@ by button, opponent facing `0x1FD -> 0x5C`.
 
 `t7_to_t8_req:ID = EXPR` / `t8_to_t7_req:ID = EXPR`: whether requirement ID holds in normal play. The converter writes an
 always-true row (EXPR non-zero) or a never-true row. One condition per id and direction; none on 0 or the list end.
-Shipped (T8 -> T7): 777 story flag (`p0 == setting(story_flag)`), 476 and 439 (`setting(flags_clear) & (p1 == 0)`), 1028
-in Heat (`p0 == setting(in_heat)`).
+Shipped (T8 -> T7): 777 story flag (`setting(story_mode) & (p0 == setting(story_flag))`; versus leaves story mode off so
+every 777 is false; Jin chapters 0=Story, 1=Karate, 2=Mishima, 3=Kazama, 4=FinalKarate), 476 and 439
+(`setting(flags_clear) & (p1 == 0)`), 1028 in Heat (`p0 == setting(in_heat)`).
 
 ### Fixes (`t8_to_t7_fix`)
 

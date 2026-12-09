@@ -60,10 +60,10 @@ rewritten so its check always passes or never passes. The rules are in `ImportPr
 | --- | --- |
 | `identity`, `character` | Self character checks. 0: the moveset acts as the character it is imported onto. 1: it acts as `character` (an id in the file's game numbering). T7: requirement 217 and the related checks in `ImporterT7::ApplyCharacterIDFixes`. Retail T8: `RetailT8Import::AdaptCharacterRequirements` uses `character` as the source identity |
 | `gender` | T7 583 (male) / 584 (female), T8 689 (male) / 690 (female). When set, the row matching the chosen gender is always true and the other never true |
-| `storyFlag` | T8 777 "story flag == X": when set, true only when X equals the value. Also the conversion rule setting `story_flag` (0 when the game decides). 1..4 select story-chapter movesets |
+| `storyFlag` | T8 777 "story flag == X": live, false outside story mode. When set, enables story mode for conversion and is true only when X equals the value (`story_mode` / `story_flag` settings). Jin: 0=Story, 1=Karate, 2=Mishima, 3=Kazama, 4=FinalKarate. Game decides: conversion keeps story mode off (every 777 never true) |
 | `inHeat` | Conversion rule setting `in_heat` (T8 to T7 conversion: T8 1028 "player is in Heat") |
 | `flagsClear` | Conversion rule setting `flags_clear` (T8 to T7 conversion: flag checks 476 / 439 compared with 0) |
-| `storyMode` | Versus: T7 558, 559, 636, 811 never true. T8 667, 668, 786, 789, 806, 1014 never true; 778, 796 always true; 484 / 485 / 486 (story flag >= / <= / == X) evaluated with value 0 |
+| `storyMode` | Versus: T7 558, 559, 636, 811 never true. T8 667, 668, 777, 786, 789, 806, 1014 never true; 778, 796 always true; 484 / 485 / 486 (story flag >= / <= / == X) evaluated with value 0. An explicit `storyFlag` still selects that 777 chapter |
 | `dlcStory` | Versus: T8 801, 802, 810 never true; 803 always true |
 | `waveIndex` | When set: T8 783 / 784 / 785 (>= / <= / == X) and 1016 (== X) evaluated against the value |
 | `battleScript` | When set: T8 769 / 770 / 771 (>= / <= / == X) evaluated against the value |
@@ -75,7 +75,7 @@ rewritten so its check always passes or never passes. The rules are in `ImportPr
 | `globalWrites` | Strip these T8 properties: 33536, 33674, 33743, 33781, 34027, 34159 |
 
 `ImportProfile::ConversionSettings` gives the values the conversion rules read through `setting(NAME)`:
-`story_flag`, `in_heat`, `flags_clear`.
+`story_mode`, `story_flag`, `in_heat`, `flags_clear`.
 
 ## How it is applied
 

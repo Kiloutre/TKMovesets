@@ -119,7 +119,8 @@ std::optional<bool> RequirementOverride(const Profile& p, Game game, uint32_t id
         return (id == 689) == (p.gender == Profile::Gender::Male);
     if (p.storyFlag != StoryFlagGameDecides && id == 777) return x == static_cast<uint32_t>(p.storyFlag); // story flag == X
     if (p.storyMode == T::Versus) {
-        if (In(id, {667, 668, 786, 789, 806, 1014})) return false; // story mode, story battle number, story flags
+        // 777 is live-gated on story mode: with versus forced it never holds (unless storyFlag above selected a chapter).
+        if (In(id, {667, 668, 777, 786, 789, 806, 1014})) return false; // story mode, story flag == X, story battle, flags
         if (In(id, {778, 796})) return true;                       // not story mode, not in story battle X
         if (auto r = Compare(id, 484, 485, 486, x, 0)) return r;   // story scripted flag >= / <= / == X: 0 outside story
     }
@@ -159,7 +160,11 @@ bool StripsProperty(const Profile& p, Game game, uint32_t id) {
 }
 
 std::map<std::string, uint32_t> ConversionSettings(const Profile& p) {
-    return {{"story_flag", static_cast<uint32_t>(p.storyFlag == StoryFlagGameDecides ? 0 : p.storyFlag)},
+    // 777 is false outside story mode. An explicit storyFlag both enables story mode and picks the chapter; otherwise
+    // T7 conversion stays in versus (every 777 never true). storyFlag 0 is Story (Act 1), not "versus".
+    const bool storyOn = p.storyFlag != StoryFlagGameDecides;
+    return {{"story_mode", storyOn ? 1u : 0u},
+            {"story_flag", static_cast<uint32_t>(storyOn ? p.storyFlag : 0)},
             {"in_heat", p.inHeat ? 1u : 0u}, {"flags_clear", p.flagsClear ? 1u : 0u}};
 }
 
