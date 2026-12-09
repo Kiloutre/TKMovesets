@@ -451,8 +451,8 @@ Rules::Applied Rules::ToT7(uint32_t id, const std::array<uint32_t, 5>& p, uint32
 }
 
 const Settings& DefaultSettings() {
-    // Must match ImportProfile's defaults (checked by tests): versus story flag, not in Heat, flags clear.
-    static const Settings defaults{{"story_flag", 0}, {"in_heat", 0}, {"flags_clear", 1}};
+    // Must match ImportProfile's defaults (checked by tests): story mode off, not in Heat, flags clear.
+    static const Settings defaults{{"story_mode", 0}, {"story_flag", 0}, {"in_heat", 0}, {"flags_clear", 1}};
     return defaults;
 }
 

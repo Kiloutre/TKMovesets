@@ -92,7 +92,7 @@ Other users of the rules besides the converters: `RetailT8Import::ApplyProfileCo
   dropped with `miss = drop`; in a condition, the requirement is false; in a fix, the value is kept, or dropped with
   `miss = drop`; in a guard, no guard is added.
 - `setting(NAME)` reads the moveset's import profile (`ImportProfile::ConversionSettings`). Known names and defaults
-  (`ConversionRules::DefaultSettings`): `story_flag` 0, `in_heat` 0, `flags_clear` 1.
+  (`ConversionRules::DefaultSettings`): `story_mode` 0, `story_flag` 0, `in_heat` 0, `flags_clear` 1.
 - Nesting of parentheses/lookups is limited to 32, expression tree depth to 64.
 
 Inputs a rule may read:
@@ -114,7 +114,7 @@ newer build needs a new `t7_t8_rules_format`.
 
 | Key | Shipped | Used by |
 | --- | --- | --- |
-| `t7_t8_rules_version` | 6 | Version of the rule content; at least 1. Compared with the built-in version at load |
+| `t7_t8_rules_version` | 8 | Version of the rule content; at least 1. Compared with the built-in version at load |
 | `t7_t8_rules_format` | 1 | Syntax version; must equal `ConversionRules::SupportedFormat` (1) |
 | `t7_to_t8_req_highest_case` | 875 | T7 -> T8: unresolved T7 ids above it are never-true |
 | `t7_to_t8_req_never_true` | 220 | T7 -> T8 never-true row id (not 0) |
@@ -182,8 +182,9 @@ by button, opponent facing `0x1FD -> 0x5C`.
 
 `t7_to_t8_req:ID = EXPR` / `t8_to_t7_req:ID = EXPR`: whether requirement ID holds in normal play. The converter writes an
 always-true row (EXPR non-zero) or a never-true row. One condition per id and direction; none on 0 or the list end.
-Shipped (T8 -> T7): 777 story flag (`p0 == setting(story_flag)`), 476 and 439 (`setting(flags_clear) & (p1 == 0)`), 1028
-in Heat (`p0 == setting(in_heat)`).
+Shipped (T8 -> T7): 777 story flag (`setting(story_mode) & (p0 == setting(story_flag))`; versus leaves story mode off so
+every 777 is false; Jin chapters 0=Story, 1=Karate, 2=Mishima, 3=Kazama, 4=FinalKarate), 476 and 439
+(`setting(flags_clear) & (p1 == 0)`), 1028 in Heat (`p0 == setting(in_heat)`).
 
 ### Fixes (`t8_to_t7_fix`)
 

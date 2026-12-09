@@ -30,8 +30,9 @@ struct Profile {
     int character = 0;
     // "Character is male/female" self checks (T7 583/584, T8 689/690): from the target, or always one gender.
     enum class Gender : int { FromTarget = 0, Male = 1, Female = 2 } gender = Gender::FromTarget;
-    // T8 Story Flag (requirement 777). Game decides on a native T8 import; conversions to T7 use 0 (versus) for it.
-    // 1..4 are story-chapter movesets (Jin: 4 = Devil Jin).
+    // T8 Story Flag (requirement 777). Live: false outside story mode, else story-flag == X. Game decides on a native
+    // T8 import; conversions to T7 leave story mode off unless this is set. Jin: 0=Story, 1=Karate, 2=Mishima,
+    // 3=Kazama, 4=FinalKarate.
     int storyFlag = StoryFlagGameDecides;
     // T8 sources converted to T7, which has no Heat and no T8 flags: "Player is in Heat" (1028) and the flag-clear
     // checks (476 / 439 compared with 0).

@@ -199,7 +199,7 @@ A requirement list ends with condition 1100 (0x44C). Condition ids used by the t
 | 224, 225 | secondary identity, scalar form |
 | 503, 504 | secondary identity, list form (255 = unused entry) |
 | 689, 690 | gender (import profile) |
-| 777 | story flag (import profile) |
+| 777 | story flag == X (false outside story mode; import profile) |
 
 See `RetailT8Import::AdaptCharacterRequirements` and `ApplyProfileConditions`.
 

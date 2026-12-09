@@ -277,8 +277,8 @@ std::vector<Byte> Convert(const TKMovesetHeader& header, std::span<const Byte> p
             // Decided by the moveset's import profile (story, modes, items, body, stage...): before the rules.
             out = *profiled ? std::pair<uint32_t, uint32_t>{0, 0} : std::pair<uint32_t, uint32_t>{neverTrue, 0}; ++rep.requirementsFixed;
         } else if (auto holds = rules.RequirementHolds(ConversionRules::ToT7, id, 0, p, settings)) {
-            // t8_to_t7_req condition: decided for normal play at conversion (e.g. 777 Story Flag == X: versus runs with
-            // the story finished, so only Jin's story-complete stance moves stay available).
+            // t8_to_t7_req condition: decided for normal play at conversion (e.g. 777 Story Flag == X: versus has story
+            // mode off, so every 777 is never true; an explicit profile storyFlag opens that chapter only).
             out = *holds ? std::pair<uint32_t, uint32_t>{0, 0} : std::pair<uint32_t, uint32_t>{neverTrue, 0}; ++rep.requirementsFixed;
         } else if (auto converted = ParamProperty(id, p, drop, moveId, settings)) { out = {converted->id, converted->value}; ++rep.propertiesFixed; }
         else if (auto mapped = drop ? std::optional<uint32_t>() : mapRequirement(id)) {

@@ -119,12 +119,17 @@ void RunConversionRulesTests() {
             rules.ToT7(t8, {2, 3, 0, 0, 0}, id, v) == C::Rules::Applied::Drop, "Wall-hit counter to T7");
     }
     Check(rules.t8MoveDefaults.size() == 50, "Retail move field defaults");
-    // Requirement conditions: 777 Story Flag == X holds only for versus (0; 4 is Devil Jin's story chapter); flag
-    // comparisons 476/439 with 0 hold (flags clear in normal play).
-    Check(rules.RequirementHolds(C::ToT7, 777, 0, {0}) == true && rules.RequirementHolds(C::ToT7, 777, 0, {4}) == false &&
+    // Requirement conditions: 777 Story Flag == X is false outside story mode (versus default); with story on it
+    // matches p0. Flag comparisons 476/439 with 0 hold (flags clear in normal play).
+    Check(rules.RequirementHolds(C::ToT7, 777, 0, {0}) == false && rules.RequirementHolds(C::ToT7, 777, 0, {4}) == false &&
         rules.RequirementHolds(C::ToT7, 476, 0, {16, 0}) == true && rules.RequirementHolds(C::ToT7, 476, 0, {16, 1}) == false &&
         rules.RequirementHolds(C::ToT7, 439, 0, {0xF0000, 0}) == true && !rules.RequirementHolds(C::ToT7, 35, 0, {4}) &&
         !rules.RequirementHolds(C::ToT8, 777, 4, {}), "Story flag and flag-clear conditions");
+    {
+        auto story = C::DefaultSettings(); story["story_mode"] = 1; story["story_flag"] = 0;
+        Check(rules.RequirementHolds(C::ToT7, 777, 0, {0}, story) == true &&
+            rules.RequirementHolds(C::ToT7, 777, 0, {1}, story) == false, "Story mode opens only the selected 777 chapter");
+    }
 
     // Every edit below must be refused as a whole.
     const std::string base(C::EmbeddedText());
@@ -292,10 +297,11 @@ void RunImportProfileTests() {
     Check(IP::FromProperties(IP::ToProperties(versus)) == versus, "Context profile round trip");
     auto req8 = [&](uint32_t id, uint32_t x) { return IP::RequirementOverride(versus, IP::Game::T8, id, {x, 0, 0, 0}); };
     auto req7 = [&](uint32_t id) { return IP::RequirementOverride(versus, IP::Game::T7, id, {1, 0, 0, 0}); };
-    Check(req8(667, 1) == false && req8(778, 0) == true && req8(796, 5) == true && req8(484, 0) == true && req8(484, 2) == false &&
-        req8(485, 7) == true && req8(801, 0) == false && req8(803, 3) == true && req8(785, 0) == true && req8(785, 2) == false &&
-        req8(771, 0) == true && req8(771, 3) == false && req8(664, 1) == false && req8(718, 9) == false && req8(691, 0) == true &&
-        req8(687, 0) == false && req8(682, 4) == false && req8(683, 4) == true && !req8(35, 1),
+    Check(req8(667, 1) == false && req8(777, 0) == false && req8(777, 4) == false && req8(778, 0) == true && req8(796, 5) == true &&
+        req8(484, 0) == true && req8(484, 2) == false && req8(485, 7) == true && req8(801, 0) == false && req8(803, 3) == true &&
+        req8(785, 0) == true && req8(785, 2) == false && req8(771, 0) == true && req8(771, 3) == false && req8(664, 1) == false &&
+        req8(718, 9) == false && req8(691, 0) == true && req8(687, 0) == false && req8(682, 4) == false && req8(683, 4) == true &&
+        !req8(35, 1),
         "T8 context requirement overrides");
     Check(req7(558) == false && req7(636) == false && req7(556) == false && req7(609) == false && req7(573) == false && req7(574) == true && !req7(35),
         "T7 context requirement overrides");
@@ -339,11 +345,12 @@ void RunImportProfileTests() {
     Check(T7ImportUtils::ValidateT7Semantics(blocks, payload.data(), payload.size(), &error), "Profiled file no longer validates: " + error);
     (void)header;
 
-    // Settings reach the conditions: story flag 4 opens Jin's Devil chapter rows, Heat and flags follow the profile.
+    // Settings reach the conditions: story flag 4 enables story mode and opens FinalKarate rows; Heat and flags follow.
     const auto& rules = ConversionRules::Current();
     P devil; devil.storyFlag = 4; devil.inHeat = true; devil.flagsClear = false;
     const auto settings = IP::ConversionSettings(devil);
-    Check(rules.RequirementHolds(ConversionRules::ToT7, 777, 0, {4}, settings) == true &&
+    Check(settings.at("story_mode") == 1 && settings.at("story_flag") == 4 &&
+        rules.RequirementHolds(ConversionRules::ToT7, 777, 0, {4}, settings) == true &&
         rules.RequirementHolds(ConversionRules::ToT7, 777, 0, {0}, settings) == false &&
         rules.RequirementHolds(ConversionRules::ToT7, 1028, 0, {1}, settings) == true &&
         rules.RequirementHolds(ConversionRules::ToT7, 476, 0, {16, 0}, settings) == false, "Profile settings in conditions");
