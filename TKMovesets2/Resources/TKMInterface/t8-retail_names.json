@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 893,
-    "name_hashes": 47292
+    "unnamed_move_rows": 882,
+    "name_hashes": 47296
   },
   "characters": [
     {
@@ -45,7 +45,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JIN (222, next 5)",
       "note": "",
       "move_count": 2742,
-      "named_move_count": 2720
+      "named_move_count": 2721
     },
     {
       "code": "bbn",
@@ -70,7 +70,7 @@
       "evidence": "movelist text; T7 t7_HEIHACHI (130, next 9)",
       "note": "",
       "move_count": 2521,
-      "named_move_count": 2501,
+      "named_move_count": 2505,
       "runtime_id": 35
     },
     {
@@ -107,7 +107,7 @@
       "evidence": "movelist text; T7 t7_LIDIA (89, next 6)",
       "note": "",
       "move_count": 2442,
-      "named_move_count": 2407,
+      "named_move_count": 2411,
       "runtime_id": 34
     },
     {
@@ -144,7 +144,7 @@
       "evidence": "movelist text; T7 t7_YOSHIMITSU (254, next 46)",
       "note": "",
       "move_count": 2609,
-      "named_move_count": 2591
+      "named_move_count": 2593
     },
     {
       "code": "crw",
@@ -156,7 +156,7 @@
       "evidence": "movelist text; T7 t7_ZAFINA (308, next 7)",
       "note": "",
       "move_count": 2325,
-      "named_move_count": 2303,
+      "named_move_count": 2309,
       "runtime_id": 25
     },
     {
@@ -181,7 +181,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_ASUKA (270, next 52)",
       "note": "",
       "move_count": 2340,
-      "named_move_count": 2317
+      "named_move_count": 2324
     },
     {
       "code": "dog",
@@ -193,7 +193,7 @@
       "evidence": "movelist text; T7 t7_EDDY (108, next 3)",
       "note": "",
       "move_count": 2249,
-      "named_move_count": 2228,
+      "named_move_count": 2229,
       "runtime_id": 33
     },
     {
@@ -354,7 +354,7 @@
       "evidence": "movelist text; T7 t7_FENG (257, next 3)",
       "note": "",
       "move_count": 2255,
-      "named_move_count": 2235
+      "named_move_count": 2239
     },
     {
       "code": "kmd",
@@ -378,7 +378,7 @@
       "evidence": "movelist text; T7 t7_ARMOR_KING (264, next 30)",
       "note": "",
       "move_count": 2538,
-      "named_move_count": 2516,
+      "named_move_count": 2522,
       "runtime_id": 39
     },
     {
@@ -403,7 +403,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LARS (221, next 2)",
       "note": "",
       "move_count": 2288,
-      "named_move_count": 2268
+      "named_move_count": 2272
     },
     {
       "code": "mnt",
@@ -415,7 +415,7 @@
       "evidence": "movelist text; T7 t7_ALISA (427, next 5)",
       "note": "",
       "move_count": 2522,
-      "named_move_count": 2501
+      "named_move_count": 2505
     },
     {
       "code": "okm",
@@ -440,7 +440,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_KING (660, next 24)",
       "note": "",
       "move_count": 2815,
-      "named_move_count": 2798
+      "named_move_count": 2799
     },
     {
       "code": "pig",
@@ -476,7 +476,7 @@
       "evidence": "movelist text; T7 t7_KUMA (188, next 187)",
       "note": "",
       "move_count": 2280,
-      "named_move_count": 2262
+      "named_move_count": 2264
     },
     {
       "code": "snk",
@@ -537,7 +537,7 @@
       "evidence": "movelist text; T7 t7_PANDA (188, next 187)",
       "note": "",
       "move_count": 2291,
-      "named_move_count": 2273
+      "named_move_count": 2275
     },
     {
       "code": "usi",
@@ -549,7 +549,7 @@
       "evidence": "movelist text; T7 t7_BOB_SATSUMA (149, next 4)",
       "note": "",
       "move_count": 2366,
-      "named_move_count": 2345,
+      "named_move_count": 2349,
       "runtime_id": 42
     },
     {
@@ -562,7 +562,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2250,
-      "named_move_count": 2229,
+      "named_move_count": 2233,
       "runtime_id": 40
     },
     {
@@ -671,7 +671,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2385,
-      "named_move_count": 2364,
+      "named_move_count": 2368,
       "runtime_id": 28
     }
   ],
@@ -17040,6 +17040,7 @@
     "0x581AC0B6": "grfko_at_kawapon",
     "0x581CF874": "Qt_fKAM_RP_LP",
     "0x58203CA2": "Zbr_unsoku_RK",
+    "0x5820DD84": "La_Side_R_RP_heat_1hit",
     "0x5821580E": "Ak_st2cr00B",
     "0x58217617": "Esc_It_lrp_y",
     "0x5821E264": "Ka_nyoidob",
@@ -19975,6 +19976,7 @@
     "0x6815C61C": "Ak_Lowashi_y",
     "0x68174DCF": "sDm_takedalow",
     "0x6818A06E": "Co_Dummy_395",
+    "0x68190DAD": "La_Side_R_RP_heat_2hit",
     "0x681913A9": "Ak_t_srp00B",
     "0x68197D0F": "sGrd_LE23",
     "0x681BE3F8": "sDm_stagger_hi34",
@@ -24688,6 +24690,7 @@
     "0x8208C7B4": "inuak_co_kicharge",
     "0x8209B51C": "sDm_tohtaiL43_NSD",
     "0x820B3D07": "pgnyt_th_1wpwp_nage_y",
+    "0x820C28FD": "La_Side_L_RP_heat_2hit",
     "0x820DF6C9": "Fall_sKAM_land",
     "0x8210F657": "bo_s04",
     "0x82123772": "sDm_HizaR32YG",
@@ -26973,6 +26976,7 @@
     "0x8E05F297": "Nj________A__05",
     "0x8E079484": "sGrd_YA38Gsp",
     "0x8E0A4138": "Ym_4LP_1LK",
+    "0x8E0B39A3": "La_Side_L_RP_heat_1hit",
     "0x8E0CB3BA": "Fu_cTurnB",
     "0x8E0E24DD": "fbsdata/battle_common_list.bin",
     "0x8E0E36BB": "amlto_at_hikui_hiji",
