@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 66,
-    "name_hashes": 47323
+    "unnamed_move_rows": 65,
+    "name_hashes": 47324
   },
   "characters": [
     {
@@ -45,7 +45,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JIN (222, next 5)",
       "note": "",
       "move_count": 2742,
-      "named_move_count": 2737
+      "named_move_count": 2738
     },
     {
       "code": "bbn",
@@ -34155,6 +34155,7 @@
     "0xB55164F1": "Nd_SuimenN_y",
     "0xB553DE86": "Okm_ZoneBurst01",
     "0xB5565BD4": "Cz_66rkrpH",
+    "0xB5569B92": "Jz_Story_sabaki_623_RP",
     "0xB55D2435": "Aa_66WPchain6",
     "0xB55E4A96": "beekw_at_sylk",
     "0xB55E6F18": "dw_ieko00",
