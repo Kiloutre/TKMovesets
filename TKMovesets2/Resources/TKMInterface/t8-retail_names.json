@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 893,
-    "name_hashes": 47285
+    "unnamed_move_rows": 65,
+    "name_hashes": 47324
   },
   "characters": [
     {
@@ -32,7 +32,7 @@
       "evidence": "movelist text; CNT characters.md",
       "note": "",
       "move_count": 2326,
-      "named_move_count": 2310,
+      "named_move_count": 2326,
       "runtime_id": 27
     },
     {
@@ -45,7 +45,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JIN (222, next 5)",
       "note": "",
       "move_count": 2742,
-      "named_move_count": 2720
+      "named_move_count": 2738
     },
     {
       "code": "bbn",
@@ -57,7 +57,7 @@
       "evidence": "movelist text; T7 t7_FRV (292, next 4)",
       "note": "",
       "move_count": 2351,
-      "named_move_count": 2335,
+      "named_move_count": 2351,
       "runtime_id": 31
     },
     {
@@ -70,7 +70,7 @@
       "evidence": "movelist text; T7 t7_HEIHACHI (130, next 9)",
       "note": "",
       "move_count": 2521,
-      "named_move_count": 2501,
+      "named_move_count": 2521,
       "runtime_id": 35
     },
     {
@@ -83,7 +83,7 @@
       "evidence": "movelist text; T7 t7_STEVE_FOX (467, next 10)",
       "note": "",
       "move_count": 2436,
-      "named_move_count": 2420
+      "named_move_count": 2436
     },
     {
       "code": "cat",
@@ -95,7 +95,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2258,
-      "named_move_count": 2242
+      "named_move_count": 2258
     },
     {
       "code": "cbr",
@@ -107,7 +107,7 @@
       "evidence": "movelist text; T7 t7_LIDIA (89, next 6)",
       "note": "",
       "move_count": 2442,
-      "named_move_count": 2407,
+      "named_move_count": 2428,
       "runtime_id": 34
     },
     {
@@ -120,7 +120,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_JACK (164, next 141)",
       "note": "",
       "move_count": 2350,
-      "named_move_count": 2334
+      "named_move_count": 2350
     },
     {
       "code": "cht",
@@ -132,7 +132,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_BRYAN (274, next 5)",
       "note": "",
       "move_count": 2312,
-      "named_move_count": 2296
+      "named_move_count": 2312
     },
     {
       "code": "cml",
@@ -144,7 +144,7 @@
       "evidence": "movelist text; T7 t7_YOSHIMITSU (254, next 46)",
       "note": "",
       "move_count": 2609,
-      "named_move_count": 2591
+      "named_move_count": 2609
     },
     {
       "code": "crw",
@@ -156,7 +156,7 @@
       "evidence": "movelist text; T7 t7_ZAFINA (308, next 7)",
       "note": "",
       "move_count": 2325,
-      "named_move_count": 2303,
+      "named_move_count": 2325,
       "runtime_id": 25
     },
     {
@@ -169,7 +169,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_CLAUDIO (180, next 13)",
       "note": "",
       "move_count": 2132,
-      "named_move_count": 2116
+      "named_move_count": 2132
     },
     {
       "code": "der",
@@ -181,7 +181,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_ASUKA (270, next 52)",
       "note": "",
       "move_count": 2340,
-      "named_move_count": 2317
+      "named_move_count": 2340
     },
     {
       "code": "dog",
@@ -193,7 +193,7 @@
       "evidence": "movelist text; T7 t7_EDDY (108, next 3)",
       "note": "",
       "move_count": 2249,
-      "named_move_count": 2228,
+      "named_move_count": 2245,
       "runtime_id": 33
     },
     {
@@ -206,7 +206,7 @@
       "evidence": "movelist text; T7 t7_ELEONOR (271, next 5)",
       "note": "",
       "move_count": 2298,
-      "named_move_count": 2282
+      "named_move_count": 2298
     },
     {
       "code": "got",
@@ -230,7 +230,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_PAUL (222, next 10)",
       "note": "",
       "move_count": 2344,
-      "named_move_count": 2328
+      "named_move_count": 2344
     },
     {
       "code": "grl",
@@ -242,7 +242,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_KAZUYA (193, next 7)",
       "note": "",
       "move_count": 2471,
-      "named_move_count": 2444
+      "named_move_count": 2461
     },
     {
       "code": "hms",
@@ -254,7 +254,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_EMILIE (245, next 2)",
       "note": "",
       "move_count": 2311,
-      "named_move_count": 2295
+      "named_move_count": 2311
     },
     {
       "code": "hrs",
@@ -266,7 +266,7 @@
       "evidence": "movelist text; T7 t7_SHAHEEN (142, next 8)",
       "note": "",
       "move_count": 2103,
-      "named_move_count": 2087
+      "named_move_count": 2103
     },
     {
       "code": "inu",
@@ -278,7 +278,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2342,
-      "named_move_count": 2326,
+      "named_move_count": 2342,
       "runtime_id": 43
     },
     {
@@ -303,7 +303,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_NSB (294, next 6)",
       "note": "",
       "move_count": 2318,
-      "named_move_count": 2302,
+      "named_move_count": 2318,
       "runtime_id": 26
     },
     {
@@ -316,7 +316,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_NINA (371, next 29)",
       "note": "",
       "move_count": 2527,
-      "named_move_count": 2511
+      "named_move_count": 2527
     },
     {
       "code": "ker",
@@ -328,7 +328,7 @@
       "evidence": "movelist text; T7 t7_KUNIMITSU (161, next 62)",
       "note": "",
       "move_count": 2326,
-      "named_move_count": 2309,
+      "named_move_count": 2325,
       "runtime_id": 41
     },
     {
@@ -341,7 +341,7 @@
       "evidence": "movelist text; T7 t7_ANNA (133, next 19)",
       "note": "",
       "move_count": 2319,
-      "named_move_count": 2297,
+      "named_move_count": 2319,
       "runtime_id": 37
     },
     {
@@ -354,7 +354,7 @@
       "evidence": "movelist text; T7 t7_FENG (257, next 3)",
       "note": "",
       "move_count": 2255,
-      "named_move_count": 2235
+      "named_move_count": 2255
     },
     {
       "code": "kmd",
@@ -366,7 +366,7 @@
       "evidence": "movelist text; T7 t7_DRAGUNOV (272, next 10)",
       "note": "",
       "move_count": 2314,
-      "named_move_count": 2297
+      "named_move_count": 2313
     },
     {
       "code": "knk",
@@ -378,7 +378,7 @@
       "evidence": "movelist text; T7 t7_ARMOR_KING (264, next 30)",
       "note": "",
       "move_count": 2538,
-      "named_move_count": 2516,
+      "named_move_count": 2538,
       "runtime_id": 39
     },
     {
@@ -391,7 +391,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2208,
-      "named_move_count": 2192
+      "named_move_count": 2208
     },
     {
       "code": "lzd",
@@ -403,7 +403,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LARS (221, next 2)",
       "note": "",
       "move_count": 2288,
-      "named_move_count": 2268
+      "named_move_count": 2288
     },
     {
       "code": "mnt",
@@ -415,7 +415,7 @@
       "evidence": "movelist text; T7 t7_ALISA (427, next 5)",
       "note": "",
       "move_count": 2522,
-      "named_move_count": 2501
+      "named_move_count": 2521
     },
     {
       "code": "okm",
@@ -427,7 +427,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2142,
-      "named_move_count": 2126,
+      "named_move_count": 2142,
       "runtime_id": 36
     },
     {
@@ -440,7 +440,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_KING (660, next 24)",
       "note": "",
       "move_count": 2815,
-      "named_move_count": 2798
+      "named_move_count": 2815
     },
     {
       "code": "pig",
@@ -452,7 +452,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LAW (312, next 25)",
       "note": "",
       "move_count": 2319,
-      "named_move_count": 2303
+      "named_move_count": 2319
     },
     {
       "code": "rat",
@@ -464,7 +464,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_LIN_XIAOYU (467, next 15)",
       "note": "",
       "move_count": 2451,
-      "named_move_count": 2435
+      "named_move_count": 2451
     },
     {
       "code": "rbt",
@@ -476,7 +476,7 @@
       "evidence": "movelist text; T7 t7_KUMA (188, next 187)",
       "note": "",
       "move_count": 2280,
-      "named_move_count": 2262
+      "named_move_count": 2280
     },
     {
       "code": "snk",
@@ -488,7 +488,7 @@
       "evidence": "movelist text; CNT characters.md; T7 t7_HWOARANG (236, next 6)",
       "note": "",
       "move_count": 2507,
-      "named_move_count": 2491
+      "named_move_count": 2507
     },
     {
       "code": "swl",
@@ -500,7 +500,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2292,
-      "named_move_count": 2274
+      "named_move_count": 2292
     },
     {
       "code": "test",
@@ -524,7 +524,7 @@
       "evidence": "movelist text; T7 t7_NSC (69, next 4)",
       "note": "",
       "move_count": 2128,
-      "named_move_count": 2112,
+      "named_move_count": 2128,
       "runtime_id": 38
     },
     {
@@ -537,7 +537,7 @@
       "evidence": "movelist text; T7 t7_PANDA (188, next 187)",
       "note": "",
       "move_count": 2291,
-      "named_move_count": 2273
+      "named_move_count": 2291
     },
     {
       "code": "usi",
@@ -549,7 +549,7 @@
       "evidence": "movelist text; T7 t7_BOB_SATSUMA (149, next 4)",
       "note": "",
       "move_count": 2366,
-      "named_move_count": 2345,
+      "named_move_count": 2365,
       "runtime_id": 42
     },
     {
@@ -562,7 +562,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2250,
-      "named_move_count": 2229,
+      "named_move_count": 2250,
       "runtime_id": 40
     },
     {
@@ -575,7 +575,7 @@
       "evidence": "movelist text; T7 t7_LEE (292, next 27)",
       "note": "",
       "move_count": 2341,
-      "named_move_count": 2325
+      "named_move_count": 2341
     },
     {
       "code": "xxa",
@@ -587,7 +587,7 @@
       "evidence": "",
       "note": "variant (body SWL = Devil Jin; moves Dj_)",
       "move_count": 2409,
-      "named_move_count": 2391
+      "named_move_count": 2409
     },
     {
       "code": "xxb",
@@ -599,7 +599,7 @@
       "evidence": "T7 t7_KAZUYA (180, next 7)",
       "note": "variant (body GRL = Kazuya; moves Kz_)",
       "move_count": 2571,
-      "named_move_count": 2539
+      "named_move_count": 2556
     },
     {
       "code": "xxc",
@@ -611,7 +611,7 @@
       "evidence": "T7 t7_JACK (167, next 144)",
       "note": "variant (body CCN = Jack-8; moves Jc_)",
       "move_count": 2487,
-      "named_move_count": 2464
+      "named_move_count": 2480
     },
     {
       "code": "xxd",
@@ -623,7 +623,7 @@
       "evidence": "",
       "note": "variant (body GRF = Paul; mixed Bx_/Zk_ moves)",
       "move_count": 1904,
-      "named_move_count": 1884
+      "named_move_count": 1900
     },
     {
       "code": "xxe",
@@ -635,7 +635,7 @@
       "evidence": "",
       "note": "variant of Devil Jin (movelist \"デビル仁\"; body SWL)",
       "move_count": 2385,
-      "named_move_count": 2367
+      "named_move_count": 2385
     },
     {
       "code": "xxf",
@@ -647,7 +647,7 @@
       "evidence": "",
       "note": "variant (moves He_ = Heihachi; not in character_list)",
       "move_count": 1959,
-      "named_move_count": 1941
+      "named_move_count": 1957
     },
     {
       "code": "xxg",
@@ -659,7 +659,7 @@
       "evidence": "",
       "note": "variant (moves He_ = Heihachi; not in character_list)",
       "move_count": 1952,
-      "named_move_count": 1936
+      "named_move_count": 1952
     },
     {
       "code": "zbr",
@@ -671,7 +671,7 @@
       "evidence": "movelist text",
       "note": "",
       "move_count": 2385,
-      "named_move_count": 2364,
+      "named_move_count": 2384,
       "runtime_id": 28
     }
   ],
@@ -1810,6 +1810,7 @@
     "0x05FE6718": "fate_antvscbr_00_y",
     "0x05FE6D7C": "Qt_zKAM_jlk00E",
     "0x0600F862": "cmnkm_un_gco_ujump",
+    "0x0601DC5E": "wDm_Kg_newrope_00",
     "0x06028532": "Co_Dummy_392",
     "0x0602951A": "sDm_Lbody_F37G",
     "0x0603D861": "cmnms_dm_y_mixlz",
@@ -1861,7 +1862,7 @@
     "0x063A776A": "cbrss_at_lprprp22",
     "0x063B5F77": "Ym_rk00",
     "0x063E1BF9": "La_RageArts00_St",
-    "0x0641F76F": "ak0641F76F________________",
+    "0x0641F76F": "kgrhi_th_noborihiji_deka_y",
     "0x0643A7A4": "sDm_KAK00_G",
     "0x06442730": "sGrd_mM25",
     "0x0645A984": "dog_w01",
@@ -2020,6 +2021,7 @@
     "0x0705D818": "okmto_at_dg_just_wp",
     "0x07065620": "hmskw_un_s4_9rk4",
     "0x0707729F": "Ka_sSTEPB",
+    "0x07099C70": "Co_st19_destruction00_1P",
     "0x070A79B5": "Mcmn_dm_y_NLdw",
     "0x070F2E42": "Ft_2WP2_end",
     "0x07111E2D": "Qt_fKAM_3LP2",
@@ -2446,6 +2448,7 @@
     "0x0939694B": "Yac02_b01_a00_y",
     "0x093CC12B": "sDm_tohtB",
     "0x093ED593": "bsnnk_at_lpsrf",
+    "0x093F6A40": "Co_st19_destruction01_2P",
     "0x09402448": "Ym_44LPRK4",
     "0x09405F9C": "kmdod_at_7lp",
     "0x0942F21F": "sGrd_KAK36",
@@ -5484,6 +5487,7 @@
     "0x19ADE8DA": "Nb_rp02",
     "0x19ADEFDB": "Zbr_sen_LK_miss",
     "0x19B085AD": "csmb_at_knee_r",
+    "0x19B0C9AF": "wDm_ND_heatsmash_01",
     "0x19B1ED4A": "mntik_at_2rk",
     "0x19B244AF": "Ab_66rkb",
     "0x19B36580": "sDm_KAO_RR_25GY14",
@@ -7609,6 +7613,7 @@
     "0x25A846D1": "Mn_lplplk",
     "0x25A8B9F9": "sDm_tuki_hi30_DMGRATE",
     "0x25A8D6D2": "sDm_KAK10_",
+    "0x25AB81F6": "Jz_Story_HeatSmash_NotDevil",
     "0x25AB90C1": "sDm_HARL0M20G",
     "0x25ADBD27": "SE_YARARE_10",
     "0x25AECB0D": "hmsik_at_6lp",
@@ -7718,6 +7723,7 @@
     "0x26417AA8": "Ka_6lrk_n",
     "0x26431913": "Fm_btp_FinLRn",
     "0x26435A46": "He_7WP",
+    "0x2643E3AA": "jn_onikubi_hold_attack",
     "0x26487FA7": "sGrd_YA46G",
     "0x264A709F": "Uk_rush_EX6",
     "0x264A9751": "He_RageArts_KO_n",
@@ -8604,6 +8610,7 @@
     "0x2B0B125F": "Kz_mach2F_DVL_y",
     "0x2B0C51FB": "Lw_Dtail",
     "0x2B10E4A6": "sDm_stagger_mlZAF",
+    "0x2B115C5E": "Co_destruction10_lose",
     "0x2B1209F0": "cmnam_un_moku_le",
     "0x2B139430": "grl_s02_vr00",
     "0x2B14877D": "grfyt_un_st4_nuke_y",
@@ -9384,6 +9391,7 @@
     "0x2F3B16E3": "Co_Dummy_565",
     "0x2F3C0E26": "Nc_CrSt_RPRK",
     "0x2F3CCAFA": "Voice_Line_016",
+    "0x2F3D069F": "An_noborihiji_Big_y",
     "0x2F41A6E3": "Wkz_9WK",
     "0x2F4335CC": "La_humi",
     "0x2F43EA6E": "Aa_chain_turnend",
@@ -9760,6 +9768,7 @@
     "0x3147CD7F": "It_zan_nX",
     "0x314896E9": "Ta_sSTEPBLp",
     "0x3149F591": "usi_rs03",
+    "0x314A005B": "Co_destruction01_lose",
     "0x314C29FD": "Ym_jira_RK",
     "0x314DA300": "cmnss_dm_y_hikkuril",
     "0x314E2E90": "bbnss_th_236lk_f",
@@ -10005,6 +10014,7 @@
     "0x327A4C9A": "ak327A4C9A________",
     "0x327B5171": "Un_sabaRP",
     "0x327B900F": "sDm_HARMD10",
+    "0x327BF61C": "Co_destruction01_win",
     "0x327DD760": "Cn_humi",
     "0x327FA388": "rat_w01_vr01",
     "0x3282D7E8": "Zbr_RPRPRPLKLPLPLKLKLP_reserve_RK",
@@ -10765,6 +10775,7 @@
     "0x36BA3883": "Re_rkBlp",
     "0x36BA6F1A": "Km_sDASHBLp",
     "0x36BCDCD9": "Kg_TTT1a_y",
+    "0x36C2921B": "Co_st21_destruction00_1P",
     "0x36C2C1F3": "Nb_sSTEPBLp",
     "0x36C2E5DD": "Qt_CrSt_LK",
     "0x36C44ECD": "Aa_IRocket",
@@ -12256,6 +12267,7 @@
     "0x3EA6387D": "lonam_th_rsokunage_f",
     "0x3EA72AD7": "wDm_GndF_00_RA_lg",
     "0x3EA7E410": "sGrd_YB57EX",
+    "0x3EA855CF": "Co_st19_destruction00_2P",
     "0x3EAC195B": "makexx_un00_br",
     "0x3EAE4C2B": "Rg_sWALKB",
     "0x3EAFBE0D": "Le_Mgun_01E",
@@ -12920,7 +12932,7 @@
     "0x425F95E7": "Jl_cWALKF",
     "0x425FADB4": "Wkz_3LPRK",
     "0x42606454": "Jc_1LKWP",
-    "0x42609AA4": "ak42609AA4________________",
+    "0x42609AA4": "kgrhi_th_noborihiji_deka_f",
     "0x4261929E": "Mk_load_Re",
     "0x4261CFD7": "kagolk_at02",
     "0x4261EED1": "pgnsu_at_skywaki_n",
@@ -14071,6 +14083,7 @@
     "0x4851E29C": "fate_crw_crwvsctr_00",
     "0x48535342": "Ym_kiku4",
     "0x4855EA93": "grlam_at_hiza_body",
+    "0x4856D1A1": "Dj_kiai_armStoryA01B02",
     "0x485A341A": "Kg_66WP_EX2_tw",
     "0x485B19A8": "Fu_sp2rKiCR",
     "0x485DA5C7": "Dj_Step_RK_RP_story",
@@ -14666,6 +14679,7 @@
     "0x4B870F78": "An_JudgmentKick_A2",
     "0x4B878AF2": "sGrd_YC01_35",
     "0x4B879580": "Ft_jplk00B",
+    "0x4B88C580": "An_noborihiji_y",
     "0x4B89398D": "Ak_DWRsid2y",
     "0x4B89CFCA": "sDm_Fjn32",
     "0x4B8AB3A8": "Ab_6lk",
@@ -15024,6 +15038,7 @@
     "0x4D66B89F": "Ym_t_srkF",
     "0x4D688A10": "sDm_KAOL10FLP30",
     "0x4D68F288": "takaba2ESC_y",
+    "0x4D6A1A7F": "Co_st21_destruction00_2P",
     "0x4D6BCACF": "aDw_Futtobi_R",
     "0x4D71B78B": "dwChg_AoUkeHlp",
     "0x4D747C23": "sDm_KAOL28LG",
@@ -16766,6 +16781,7 @@
     "0x56BF2F99": "Ln_4lp",
     "0x56C2806F": "ccnkm_co_back90",
     "0x56C55A02": "Ym_1LP",
+    "0x56C59329": "sGrd_LE24_noWallGuard_aimall",
     "0x56C68E3A": "Kg_MEX233_y",
     "0x56C75565": "sDm_Ptn35B",
     "0x56C757FD": "It_6lrk",
@@ -17036,6 +17052,7 @@
     "0x581AC0B6": "grfko_at_kawapon",
     "0x581CF874": "Qt_fKAM_RP_LP",
     "0x58203CA2": "Zbr_unsoku_RK",
+    "0x5820DD84": "La_Side_R_RP_heat_1hit",
     "0x5821580E": "Ak_st2cr00B",
     "0x58217617": "Esc_It_lrp_y",
     "0x5821E264": "Ka_nyoidob",
@@ -19971,6 +19988,7 @@
     "0x6815C61C": "Ak_Lowashi_y",
     "0x68174DCF": "sDm_takedalow",
     "0x6818A06E": "Co_Dummy_395",
+    "0x68190DAD": "La_Side_R_RP_heat_2hit",
     "0x681913A9": "Ak_t_srp00B",
     "0x68197D0F": "sGrd_LE23",
     "0x681BE3F8": "sDm_stagger_hi34",
@@ -20131,7 +20149,7 @@
     "0x690B6521": "ant_w02_vr00",
     "0x690ECC9A": "Km_hpwk00",
     "0x690EDB30": "klwkm_at_360rk",
-    "0x69115068": "ak69115068___________",
+    "0x69115068": "kgrhi_th_noborihiji_y",
     "0x6911C09D": "sDm_FjnL0Mx",
     "0x6911E316": "J_th_kgbuskg_y",
     "0x691274F8": "Ym_kamitakeH",
@@ -24159,6 +24177,7 @@
     "0x7F705D6B": "Hw_2LKRK_RF",
     "0x7F72EB3B": "He_RageArts_y2_Treasure_7CS",
     "0x7F7328AC": "wkztb_at_66wp",
+    "0x7F735770": "Co_destruction00_win",
     "0x7F7725C0": "Xxb_1LPRK10",
     "0x7F77CE6C": "wDm_AirF_00_low",
     "0x7F7C32C4": "Bx_rkbRP00",
@@ -24684,6 +24703,7 @@
     "0x8208C7B4": "inuak_co_kicharge",
     "0x8209B51C": "sDm_tohtaiL43_NSD",
     "0x820B3D07": "pgnyt_th_1wpwp_nage_y",
+    "0x820C28FD": "La_Side_L_RP_heat_2hit",
     "0x820DF6C9": "Fall_sKAM_land",
     "0x8210F657": "bo_s04",
     "0x82123772": "sDm_HizaR32YG",
@@ -25457,6 +25477,7 @@
     "0x8642C287": "klwkm_at_10tessa",
     "0x86438DFB": "grl_w00",
     "0x86461E2B": "nagexx_at27_n",
+    "0x864811A1": "Co_st19_destruction01_1P",
     "0x86485DB0": "bsn_s00",
     "0x8648B2AD": "mntha_at_6lp",
     "0x8649B581": "catkw_th_wpnuke_y",
@@ -25521,6 +25542,7 @@
     "0x869F0F7C": "Jz_gyakurp_Story",
     "0x86A0420C": "Cat_9wp_y_BIG",
     "0x86A15325": "der_sta_99",
+    "0x86A195EA": "An_noborihiji_Km_y",
     "0x86A1C62D": "Le_lrk01F",
     "0x86A41A1B": "Jc_practice_KAM",
     "0x86A54C61": "kgraz_at_hmlp",
@@ -26531,7 +26553,7 @@
     "0x8BDBDD19": "Jn_sabaLlk_y",
     "0x8BE94CF5": "kercb_at_s4_rups",
     "0x8BE9A49D": "sDm_tuki_hiB_R_kick",
-    "0x8BE9B9BC": "ak8BE9B9BC________________",
+    "0x8BE9B9BC": "kgrhi_th_noborihiji_kuma_f",
     "0x8BEA4DC3": "Okm_zanLV2_y",
     "0x8BEA771E": "ghpmo_th_lnage_y",
     "0x8BEB2DB7": "Cat_6rkrk4",
@@ -26793,7 +26815,7 @@
     "0x8D15E8B5": "Cp_RPLP",
     "0x8D16C6CF": "Ym_kin_8WP",
     "0x8D16D1BC": "sDm_KAOR3RG",
-    "0x8D170ED5": "ak8D170ED5___________",
+    "0x8D170ED5": "kgrhi_th_noborihiji_f",
     "0x8D1774D9": "Mn_nlpierceE",
     "0x8D1B8441": "Cp_29rk00E",
     "0x8D1EA7C4": "Ln_rk00_H",
@@ -26969,6 +26991,7 @@
     "0x8E05F297": "Nj________A__05",
     "0x8E079484": "sGrd_YA38Gsp",
     "0x8E0A4138": "Ym_4LP_1LK",
+    "0x8E0B39A3": "La_Side_L_RP_heat_1hit",
     "0x8E0CB3BA": "Fu_cTurnB",
     "0x8E0E24DD": "fbsdata/battle_common_list.bin",
     "0x8E0E36BB": "amlto_at_hikui_hiji",
@@ -27270,6 +27293,7 @@
     "0x8FD10084": "comkw_dm_slide_short",
     "0x8FD24303": "cDm_KAR30M_20G",
     "0x8FD2F401": "sDm_HARR23MG",
+    "0x8FD5B429": "Co_st11_destruction00_2P",
     "0x8FD6FD56": "Ym_Xrplp01",
     "0x8FDA1C6B": "wDm_Ft_Lnage_00",
     "0x8FDB1214": "It_s_tlplp",
@@ -29546,6 +29570,7 @@
     "0x9BCEBA23": "knkna_at_strp",
     "0x9BD02EBE": "takabaESC_y",
     "0x9BD2E5E9": "Dj_FLnage_n",
+    "0x9BD2E967": "sGrd_RE24_noWallGuard_aimall",
     "0x9BD46D92": "dogss_at_1wk",
     "0x9BD4BB57": "Gpe_un_turnRL1",
     "0x9BD73AC4": "Voice_Line_021",
@@ -30021,6 +30046,7 @@
     "0x9E83168C": "pgnsu_un_festeloop",
     "0x9E84FBC5": "pigam_un_kiai_tame_tukare",
     "0x9E8752D5": "Co_Dummy_02",
+    "0x9E885D9A": "Co_destruction00_lose",
     "0x9E893351": "jp2lk_00_chakE",
     "0x9E89FD17": "d_pu01C3",
     "0x9E8A4DC3": "Dj_ho_ft",
@@ -31217,6 +31243,7 @@
     "0xA5199E05": "An_ki03_Judgment",
     "0xA519A70C": "Co_R_lp00R_",
     "0xA51B6F93": "Nb_t_srp00",
+    "0xA51B8373": "Co_st11_destruction01_1P",
     "0xA51D9DCD": "He_FRnage_n",
     "0xA51F7C5D": "Uk_lowrp_01",
     "0xA521F204": "Ka_test_y2",
@@ -31781,6 +31808,7 @@
     "0xA846D320": "Lw_RageArts_n2",
     "0xA848C6CC": "dm_asi_lr_FR",
     "0xA849503C": "sDm_Aa_kaitenR",
+    "0xA849D680": "Dj_kiai_StoryA01B02",
     "0xA84B8D95": "Ta_lplk",
     "0xA8521819": "Lon_66lparm",
     "0xA854DABD": "usitb_at_sokuten",
@@ -34127,6 +34155,7 @@
     "0xB55164F1": "Nd_SuimenN_y",
     "0xB553DE86": "Okm_ZoneBurst01",
     "0xB5565BD4": "Cz_66rkrpH",
+    "0xB5569B92": "Jz_Story_sabaki_623_RP",
     "0xB55D2435": "Aa_66WPchain6",
     "0xB55E4A96": "beekw_at_sylk",
     "0xB55E6F18": "dw_ieko00",
@@ -34845,6 +34874,7 @@
     "0xB9370042": "Sm_IDevil",
     "0xB937AE29": "sDm_KAOB30_GY19",
     "0xB9392965": "Nc_2LK",
+    "0xB93D707B": "An_noborihiji_Km_n",
     "0xB93E0E01": "He_s_trk01",
     "0xB93ECA78": "sDm_KAOR0M24G",
     "0xB940A0AD": "Nj_Nkam_WK",
@@ -35162,6 +35192,7 @@
     "0xBAD5C942": "Un_tukimid2",
     "0xBAD99E5F": "Co_IHarisen",
     "0xBADA493C": "Ak_6RK",
+    "0xBADBDA93": "An_noborihiji_n",
     "0xBADC22EF": "Cp_4rplk",
     "0xBADD3FA5": "Mz_FirebanESC_y",
     "0xBAE0D450": "Wkz_9LP_y",
@@ -35179,6 +35210,7 @@
     "0xBAEF7591": "YKz_cr2st_00_Rv",
     "0xBAF0DE07": "Mt_jprk00G",
     "0xBAF1A7E4": "sDm_FjnB37",
+    "0xBAF25633": "Co_destruction10_win",
     "0xBAF265A5": "cml_at_sjplk02",
     "0xBAF45777": "crwha_un_mataude_nuke_f",
     "0xBAF4A412": "Nd_3LP",
@@ -37173,6 +37205,7 @@
     "0xC5575E11": "Ym_kin_LPRK_mutou",
     "0xC558EBD0": "hms_s00_vr01",
     "0xC5593477": "Ym_kin_RPWP",
+    "0xC55968C8": "An_noborihiji_Big_n",
     "0xC559B4A9": "Zbr_LPRP",
     "0xC55A8233": "Pm_count_rk01",
     "0xC55C6671": "sGrd_rplk00",
@@ -39429,6 +39462,7 @@
     "0xD14A3412": "Hw_lowkake",
     "0xD14A79BA": "Pl_sdtetsuE",
     "0xD14C8A34": "he_co03_m1",
+    "0xD14EA4D8": "jn_onikubi_attack",
     "0xD14F5AFF": "cat_sta_99",
     "0xD14FD8D1": "Hw_RageArts_y_small",
     "0xD1502D91": "jun_mc01",
@@ -42164,6 +42198,7 @@
     "0xE012982D": "sDm_KAO0025",
     "0xE01375AA": "bbnsu_dm_brekickyara2",
     "0xE013CB8D": "Co_jpRlp00",
+    "0xE013E082": "Wkz_Wkz_HeatSmash2_RITSUKON",
     "0xE01455BD": "crwoz_at_tyu_lk",
     "0xE015DEF2": "pigss_at_s4_666lk",
     "0xE016399E": "ghost/ant_11.ava",
@@ -43075,6 +43110,7 @@
     "0xE4F3E4FD": "cmnna_at_Bmk1",
     "0xE4F5FBC5": "dm_hara_07ex",
     "0xE4F7D3A4": "fate_zbrvsbee_00_y",
+    "0xE4FA7135": "Co_st11_destruction00_1P",
     "0xE4FB64AC": "sGrd_YA36",
     "0xE4FB7C30": "bsn_win_00",
     "0xE4FC2E59": "sDm_harawaR37",
@@ -43174,7 +43210,7 @@
     "0xE589FA1E": "Jl_fs_y",
     "0xE58C6041": "ccnik_at_jrk",
     "0xE58C8B8B": "Kg_LKRP6RP_NewDASH_kyouka",
-    "0xE58E6EEB": "akE58E6EEB________________",
+    "0xE58E6EEB": "kgrhi_th_noborihiji_kuma_y",
     "0xE590AB9B": "wkzcb_at_snk_enban",
     "0xE591718B": "La_rk00B_n",
     "0xE5940210": "zbryt_at_fus_nrk_01_tsuki",
@@ -43963,6 +43999,7 @@
     "0xE9B43BF4": "Lw_newtobikeri_01_EX_n",
     "0xE9B78461": "Cp_46rklk",
     "0xE9B7A277": "Co_Dummy_427",
+    "0xE9B8635B": "Kz_sDASHFLp_start01_story",
     "0xE9B8EBD7": "PET_Item_n",
     "0xE9B9100D": "Kz_Story_Std_WPK",
     "0xE9BD42D4": "Ln_6rklp",
@@ -44883,6 +44920,7 @@
     "0xEEF3746C": "Ft_6RPWP_heat3",
     "0xEEF4AA55": "pgnmo_at_V_kgcc_n",
     "0xEEF53A5A": "sDm_Fjn32B",
+    "0xEEF5EBCD": "Co_st11_destruction01_2P",
     "0xEEF7D5AE": "Pm_count_rp01",
     "0xEEFA136A": "sDm_Fjn42B",
     "0xEEFBD75D": "V_un_kgrc2_y",
@@ -47566,6 +47604,7 @@
     "0xFD9A9261": "Cp_Bnage_n",
     "0xFD9DBE71": "Ak_RageArts01",
     "0xFD9F8710": "Co_2pt_GrpS_y",
+    "0xFDA0ADC2": "jn_onikubi_hold",
     "0xFDA1364B": "Ni_srptrk2",
     "0xFDA14BD3": "J2_Robolrp",
     "0xFDA3CFF7": "Le_sya323lk",
