@@ -18,8 +18,8 @@
   "statistics": {
     "fighters": 53,
     "move_rows": 119752,
-    "unnamed_move_rows": 55,
-    "name_hashes": 47334
+    "unnamed_move_rows": 54,
+    "name_hashes": 47335
   },
   "characters": [
     {
@@ -107,7 +107,7 @@
       "evidence": "movelist text; T7 t7_LIDIA (89, next 6)",
       "note": "",
       "move_count": 2442,
-      "named_move_count": 2438,
+      "named_move_count": 2439,
       "runtime_id": 34
     },
     {
@@ -46896,6 +46896,7 @@
     "0xF9C26722": "sDm_Ptn41LG",
     "0xF9C46419": "Jpe_un_jdashRF",
     "0xF9C4F849": "YKz_sDASHF",
+    "0xF9C53831": "Nd_66RP_story_DLC_buppa01",
     "0xF9C5AC5B": "sDm_flk_47",
     "0xF9C6A1F8": "sGrd_pwkrhvy30",
     "0xF9C757A4": "Cp_40lrkR02",
